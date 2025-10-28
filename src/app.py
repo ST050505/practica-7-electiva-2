@@ -13,7 +13,7 @@ def hello_world():
             database="testdb"
         )
         cursor = connection.cursor()
-        cursor.execute("SELECT 'Conexión exitosa con MySQL desde Flask!'")
+        cursor.execute("SELECT 'Hola mundo - Conexión exitosa con MySQL desde Flask!'")
         result = cursor.fetchone()
         return f"<h2>{result[0]}</h2>"
     except Exception as e:
